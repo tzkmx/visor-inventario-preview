@@ -1,0 +1,681 @@
+Cuenta,Ubicación,SKU,Almacén,Cantidad
+cuenta1,aclaraciones,508-ZM,Saldos A,2
+cuenta1,ACLARACIONES,ANDA-9BN,Garantias,1
+cuenta1,ACLARACIONES,AUDI-ZM,Saldos B,1
+cuenta1,ACLARACIONES,BANCO-5A,Saldos B,5
+cuenta1,aclaraciones,BANCO-7BN,Saldos A,1
+cuenta2,ACLARACIONES,BANCO-4AZ,Garantias,1
+cuenta2,ACLARACIONES,BANCO-VKO,Garantias,4
+cuenta2,ACLARACIONES,BARB-VI,Garantias,1
+cuenta1,ACLARACIONES,BICI-ZM,Saldos B,1
+cuenta1,ACLARACIONES,BIDU-07,Saldos B,11
+cuenta1,ACLARACIONES,CAJON-11,Saldos B,3
+cuenta1,ACLARACIONES,CAMA-5HZ,Saldos B,1
+cuenta2,ACLARACIONES,CAMP-92,Garantias,1
+cuenta2,ACLARACIONES,CARRI-9HZ,Garantias,3
+cuenta2,ACLARACIONES,CLOS-4AZ,Saldos A,3
+cuenta1,ACLARACIONES,CUNA-9HZ,Saldos B,6
+cuenta2,ACLARACIONES,DRILL-84,Garantias,15
+cuenta2,ACLARACIONES,GAME-OQ,Saldos A,2
+cuenta2,ACLARACIONES,JADE-07,Garantias,1
+cuenta1,ACLARACIONES,LAMB-9XU,Saldos B,4
+cuenta2,ACLARACIONES,LIT1-JN,Garantias,1
+cuenta1,ACLARACIONES,MECE-9AZ,Saldos B,1
+cuenta1,ACLARACIONES,MESA-77,Garantias,1
+cuenta2,ACLARACIONES,MPARED-9LK,Saldos A,1
+cuenta1,ACLARACIONES,OXI-23,Garantias,4
+cuenta1,ACLARACIONES,PINOL-58,Saldos B,2
+cuenta1,aclaraciones,RACK-42,Saldos A,2
+cuenta2,ACLARACIONES,SBEBE-9QQ,Garantias,1
+cuenta1,aclaraciones,SHOE-7P,Saldos A,1
+cuenta1,ACLARACIONES,SILLA-5A,Saldos B,1
+cuenta1,ACLARACIONES,SILLA-2K2,Saldos B,6
+cuenta2,ACLARACIONES,SILLA-AZ5,Garantias,1
+cuenta2,ACLARACIONES,SILLA-ZN58,Garantias,3
+cuenta1,ACLARACIONES,STUF-O5,Saldos B,1
+cuenta1,ACLARACIONES,TOLD-11,Garantias,1
+cuenta2,CL01A2,CAMP-07,Garantias,2
+cuenta2,CL01A3,SHOE-5P,Garantias,1
+cuenta2,CL01A4,STUF-11,Garantias,1
+cuenta2,CL01A5,TOLD-11,Garantias,1
+cuenta2,CL01B2,PATIN-84,Garantias,1
+cuenta2,CL01B3,GRAV-9K,Garantias,2
+cuenta2,CL02A2,ANDA-5BN,Garantias,1
+cuenta2,CL02A3,BICI-ZM,Garantias,1
+cuenta2,cl02a5,CAMI-11,Garantias,1
+cuenta2,cl02a6,CAMI-11,Garantias,1
+cuenta2,cl02a6,RACK-58,Garantias,2
+cuenta2,CL02B2,BICI-KX,Garantias,1
+cuenta2,CL03A5,BANCO-9A,Garantias,3
+cuenta2,CL03A6,BICI-58,Garantias,2
+cuenta2,CL03A6,SILLA-84,Garantias,2
+cuenta2,CL03B2,RUED-11,Garantias,1
+cuenta2,CL03B4,GAME-VI,Garantias,1
+cuenta2,CL03b6,BULL-01,Garantias,2
+cuenta2,CL03b6,PISO-9AZ,Garantias,1
+cuenta2,CL04A2,CAMI-11,Garantias,1
+cuenta2,CL04A4,CARP-6E7,Garantias,1
+cuenta2,CL04A5,DRILL-84,Garantias,2
+cuenta2,CL04A6,DRILL-58,Garantias,1
+cuenta2,CL04A6,TERMO-9ZM,Garantias,1
+cuenta2,cl04b4,CAMI-11,Garantias,1
+cuenta2,cl04b5,BANCO-2AZ,Garantias,1
+cuenta1,CL05A1,LAMB-9LK,Saldos A,4
+cuenta2,cl05A6,CAMA-39CQ,Garantias,1
+cuenta2,CL05B1,BANCO-2BN,Saldos A,3
+cuenta2,CL05B6,BURO-9IWB,Garantias,1
+cuenta2,CL05B6,SILLA-11,Garantias,1
+cuenta2,Cl06a4,SILLA-07,Saldos A,5
+cuenta2,CL06A5,TERMO-9ZM,Garantias,1
+cuenta2,CL06B3,DESK-84,Garantias,2
+cuenta2,CL06B3,TERMO-9ZM,Garantias,1
+cuenta2,CL06B5,SILLA-LT5,Garantias,1
+cuenta2,Cl07A6,CAMI-23A,Garantias,1
+cuenta2,Cl07A6,SILLA-5K,Garantias,1
+cuenta2,CL07B3,SHOE-5K,Garantias,1
+cuenta2,Cl07b6,BANCO-VKO2,Garantias,1
+cuenta2,Cl07b6,SILLA-7K,Garantias,1
+cuenta2,cl08a4,CAMA-39CQ,Garantias,1
+cuenta2,cl08a4,STUF-07,Garantias,1
+cuenta2,CL08A6,STUF-84,Garantias,1
+cuenta2,cl08b4,SILLA-AZ,Garantias,1
+cuenta2,CL08B6,BICI-58,Garantias,1
+cuenta2,CL08B6,SILLA-2K2,Garantias,1
+cuenta2,cl09a4,PESA-11,Garantias,1
+cuenta2,CL09A6,BANCO-9K,Garantias,7
+cuenta1,CL09B1,SILLA-QU2,Saldos A,7
+cuenta2,CL09B5,BANCO-4BN,Garantias,1
+cuenta2,CL09b6,COOK-84,Garantias,1
+cuenta2,CL10A1,BANCO-9V,Saldos A,5
+cuenta2,CL10A4,ANDA-5BN,Garantias,2
+cuenta2,CL10A6,BANCO-5A,Garantias,1
+cuenta2,cl10b3,BICI-11,Garantias,1
+cuenta2,CL10b5,COOK-92,Garantias,1
+cuenta2,CL10B6,CAMA-39CQ,Garantias,1
+cuenta2,cl11a3,CARP-11,Garantias,1
+cuenta2,cl11a3,TERMO-9ZM,Garantias,1
+cuenta2,cl11a6,STUF-07,Garantias,2
+cuenta2,CL11B3,JADE-84,Garantias,1
+cuenta2,CL11B3,TERMO-9ZM,Garantias,2
+cuenta2,CL12A3,TOLD-7E0,Garantias,3
+cuenta2,cl12a5,COOK-11,Garantias,1
+cuenta2,cl12a5,TOLD-84,Garantias,3
+cuenta2,CL12B1,TOLD-5E7,Saldos A,2
+cuenta2,cl12b3,STUF-02,Garantias,1
+cuenta2,Cl12b5,BANCO-4BY,Garantias,1
+cuenta1,CL12B5,EASY-84,Saldos B,1
+cuenta2,cl12b6,BANCO-7BN,Garantias,1
+cuenta2,CL13A1,SILLA-58,Saldos A,5
+cuenta2,CL13A5,MESA-84,Garantias,1
+cuenta2,CL13B4,COOK-07,Garantias,2
+cuenta1,CL14A1,CUNA-9HZ,Saldos A,4
+cuenta2,CL14A4,BICI-WL,Garantias,1
+cuenta1,CL14B1,AMACA-ZM,Saldos A,3
+cuenta2,CL14B4,SILLA-BN,Garantias,2
+cuenta1,CL14b7,MOP-11,Garantias,1
+cuenta2,GVP,ESPE-V631,Garantias,1
+cuenta1,MA118A2,AMACA-ZM,Saldos B,3
+cuenta2,MA118A6,ANDA-5BN,Garantias,1
+cuenta2,MA118B3,CARP-84,Garantias,1
+cuenta1,MA118B6,CLOS-11,Saldos B,1
+cuenta1,MA1A8B6,BANCO-VKO2,Saldos B,1
+cuenta2,ma20b5,BANCO-7BN,Garantias,1
+cuenta2,MA20B6,CUNA-9AZ,Garantias,1
+cuenta1,MA21A2,RUED-11,Garantias,1
+cuenta2,MA21A4,PISO-9XU,Garantias,1
+cuenta2,MA21A5,LAMB-9AZ,Garantias,1
+cuenta2,MA21A6,CLOS-07,Garantias,1
+cuenta2,MA21A6,MULE-PJ,Garantias,1
+cuenta2,MA21A6,TERMO-9GU,Garantias,1
+cuenta2,MA21B3,MCENT-9BY,Garantias,1
+cuenta2,MA21B7,FACE-11,Garantias,1
+cuenta2,MA22A5,ANDA-5BN,Garantias,1
+cuenta1,MA22B3,SILLA-2K,Saldos B,1
+cuenta2,MA22B6,ASA-5K,Garantias,1
+cuenta2,MA22B7,SILLA-84,Garantias,4
+cuenta1,MA23A2,MTV1-GU,Saldos B,1
+cuenta2,MA23A7,BANCO-9A,Garantias,3
+cuenta2,MA23A7,SART-01,Garantias,1
+cuenta2,ma23b4,BURO-9QHV,Garantias,1
+cuenta2,MA24A2,PISO-9AZ,Garantias,1
+cuenta1,MA25A7,SHOE-5K,Saldos B,2
+cuenta2,MA25B2,STUF-84,Garantias,1
+cuenta2,MA26A4,CARP-6E7,Garantias,2
+cuenta2,MA26A5,COOK-84,Garantias,1
+cuenta2,MA26A7,BICI-58,Garantias,1
+cuenta2,MA26b6,CARP-11,Garantias,2
+cuenta1,MA27A4,MALLA-58,Saldos B,2
+cuenta1,MA27B2,BULL-84,Garantias,1
+cuenta1,MA27B5,CUNA-9AZ,Saldos B,1
+cuenta2,MA27B6,TOLD-7E0,Garantias,1
+cuenta2,ma28a2,LAMB-9BN,Garantias,1
+cuenta2,MA28A4,BANCO-5K,Garantias,1
+cuenta2,ma28a6,BANCO-9A,Garantias,1
+cuenta1,MA28A6,LAMB-9AZ,Saldos B,1
+cuenta1,MA28A7,BANCO-2AZ,Saldos B,1
+cuenta1,MA28B5,PINON-13,Saldos B,1
+cuenta1,MA29A2,DESK-84,Garantias,1
+cuenta1,MA29A4,RACK-42,Saldos B,1
+cuenta1,MA29B2,BULL-84,Garantias,1
+cuenta1,MA29B2,RUED-7D,Garantias,1
+cuenta1,MA29B7,BANCO-OTT,Saldos B,1
+cuenta2,ma30a2,MTV1-BN,Garantias,1
+cuenta1,MA30A4,SHOE-23K,Saldos B,2
+cuenta1,ma30b3,BULL-84,Garantias,1
+cuenta1,MA30b6,CUNA-9AZ,Saldos B,1
+cuenta2,MA31A2,CARP-6E7,Garantias,1
+cuenta1,ma31a5,CARP-84,Garantias,1
+cuenta2,MA31B2,BANCO-5K,Garantias,1
+cuenta2,MA31B3,CARP-11,Garantias,16
+cuenta1,MA31B4,MPARED-9LK,Saldos B,1
+cuenta1,MA31B5,BANCO-OTT,Saldos B,1
+cuenta1,MA31B6,CLOS-4AZ,Saldos B,1
+cuenta2,ma31b7,SHOE-5P,Garantias,1
+cuenta2,MB19A5,BANCO-4BN,Garantias,4
+cuenta2,MB19A6,PISO-9LK,Garantias,1
+cuenta2,MB19A7,PISO-9LK,Garantias,1
+cuenta2,MB20A2,BULL-84,Garantias,1
+cuenta2,MB20A3,AMACA-ZM,Garantias,1
+cuenta1,MB20A3,JUMP-5HZ,Garantias,1
+cuenta1,MB20A6,DESK-84,Garantias,1
+cuenta2,MB20A7,ESPE-V631,Garantias,3
+cuenta2,MB20B4,AMACA-ZM,Garantias,2
+cuenta2,MB20B5,FACE-11,Garantias,1
+cuenta2,mb21a3,BANCO-7GU,Garantias,1
+cuenta1,mb21a3,SILLA-11,Garantias,1
+cuenta2,MB21A5,SILLA-2K2,Garantias,1
+cuenta2,MB21A6,STUF-02,Garantias,1
+cuenta2,MB21A7,FACE-11,Garantias,2
+cuenta2,MB21B3,BULL-84,Garantias,2
+cuenta2,MB21B3,SILLA-ZN58,Garantias,1
+cuenta2,MB21B7,TOLD-84,Garantias,4
+cuenta2,MB22A3,BULL-84,Garantias,5
+cuenta2,MB22A4,PATIN-07,Garantias,1
+cuenta1,MB22A5,SILLA-11,Garantias,1
+cuenta1,MB22B4,DESK-84,Garantias,1
+cuenta2,MB22B7,OXI-84,Garantias,67
+cuenta2,mb23a2,RUED-7D,Garantias,1
+cuenta1,MB23A6,CUNA-9AZ,Saldos B,1
+cuenta2,mb23b4,CARP-6E7,Garantias,5
+cuenta2,MB24A2,BANCO-5A,Garantias,2
+cuenta2,MB24A2,PISO-9LK,Garantias,1
+cuenta2,mb24a3,SILLA-11,Garantias,1
+cuenta2,MB24A5,DGIT-11,Garantias,1
+cuenta1,MB24A5,RUED-7D,Garantias,1
+cuenta1,MB24A7,ASA-7V,Garantias,1
+cuenta1,MB24A7,CARP-84,Garantias,1
+cuenta1,MB24A7,MOP-11,Garantias,1
+cuenta1,MB24A7,SILLA-11,Garantias,4
+cuenta1,mb24b2,TOLD-7E0,Garantias,1
+cuenta1,MB24B6,AMACA-WL,Saldos B,1
+cuenta2,MB25A3,BULL-84,Garantias,1
+cuenta2,MB25A3,SILLA-11,Garantias,1
+cuenta2,mb25a5,BANCO-VKO2,Garantias,1
+cuenta1,MB25A5,PATIN-07,Garantias,2
+cuenta1,MB25B2,BANCO-2AZ,Saldos B,1
+cuenta1,mb25b4,GAME-DLC,Garantias,1
+cuenta1,MB25B7,PUAS6-3B,Saldos B,1
+cuenta2,mb26a3,CAMA-7CQ,Garantias,1
+cuenta2,mb26a3,LAMB-9AZ,Garantias,2
+cuenta2,mb26a3,SILLA-GU,Garantias,1
+cuenta1,MB26A7,BANCO-OTT,Saldos B,2
+cuenta1,MB26A7,SHOE-5K,Saldos B,1
+cuenta2,MB26B2,CAMP-84,Garantias,1
+cuenta2,mb26b4,BURO-9QHV,Garantias,2
+cuenta2,mb26b6,MESA-77,Garantias,2
+cuenta1,MB27A2,SHOE-23K,Saldos B,1
+cuenta2,mb27a4,SILLA-11,Garantias,1
+cuenta1,MB27A5,TOLD-7E0,Saldos B,1
+cuenta2,MB27B5,DRILL-58,Garantias,1
+cuenta1,MB27B6,TOCA-9LK,Saldos B,1
+cuenta2,MB28A2,BURO-9IWB,Garantias,1
+cuenta2,MB28A3,CAMI-11,Garantias,7
+cuenta2,MB28A4,MESA-OTT,Garantias,1
+cuenta1,MB28A4,TOLD-84,Garantias,2
+cuenta2,MB28A7,DRILL-58,Garantias,1
+cuenta2,MB28B4,BULL-84,Garantias,1
+cuenta2,MB28B7,DRILL-84,Garantias,2
+cuenta2,MB29A4,DRILL-58,Garantias,1
+cuenta1,MB29A6,CUNA-9HZ,Saldos B,1
+cuenta2,MB29A7,BURO-9QHV,Garantias,1
+cuenta2,mb29b6,RUED-11,Garantias,1
+cuenta1,MB30A2,CARP-11,Garantias,1
+cuenta2,MB30A3,CAMA-9K,Garantias,1
+cuenta2,MB30A3,TOLD-5E7,Garantias,1
+cuenta1,MB30A4,LAMB-5BN,Garantias,1
+cuenta2,MB30a4,SILLA-5K,Garantias,1
+cuenta1,MB30A6,STUF-07,Saldos B,1
+cuenta1,MB30B2,BANCO-2BY,Garantias,1
+cuenta1,MB30B2,RUED-7D,Garantias,1
+cuenta2,Mb30b5,MULE-TJ,Garantias,1
+cuenta2,mb30b6,CARP-11,Garantias,1
+cuenta1,MB30B7,SILLA-11,Garantias,1
+cuenta2,MB31A4,BANCO-9A,Garantias,1
+cuenta1,MB31A6,GAME-VI,Merma,1
+cuenta2,Mb31a7,BICI-KX,Garantias,1
+cuenta2,MB31B2,JADE-84,Garantias,1
+cuenta2,MC202A5,CARP-11,Saldos A,20
+cuenta2,MC302B5,CARP-11,Saldos A,19
+cuenta2,MC310B5,CARP-11,Saldos A,19
+cuenta2,MC314A3,PATIN-07,Garantias,3
+cuenta2,MC317B5,CARP-11,Saldos A,19
+cuenta2,MF33B1,DRILL-11,Saldos A,1
+cuenta2,MGAR037,BANCO-4BY,Garantias,1
+cuenta2,MGAR043,MESA-01,Garantias,1
+cuenta2,MGAR046,BANCO-OTT2,Garantias,3
+cuenta2,MGAR047,SILLA-BN,Garantias,1
+cuenta2,MGAR105,BANCO-OTT2,Garantias,1
+cuenta2,MJ04B1,508-IR,Saldos A,1
+cuenta2,MO03A3,CAMA-39CQ,Saldos A,3
+cuenta2,MO07A3,CAMA-39CQ,Saldos A,2
+cuenta2,mp01a1,EASY-84,Garantias,1
+cuenta2,MP01A4,ASA-96K,Garantias,1
+cuenta2,MP01A5,SILLA-07,Saldos A,8
+cuenta1,MP02A2,SILLA-AZ,Saldos B,1
+cuenta2,MP02A5,CARP-11,Garantias,6
+cuenta1,MP02A6,LIT1-TC,Saldos B,1
+cuenta1,MP02B2,BANCO-VKO2,Saldos B,1
+cuenta2,MP02B5,PISO-9LK,Garantias,1
+cuenta2,MP03A4,BICI-ZM,Garantias,1
+cuenta2,MP03A5,SILLA-BN,Garantias,1
+cuenta2,MP03B2,ASA-5K,Garantias,1
+cuenta1,MP03B3,SILLA-5A,Saldos B,1
+cuenta2,MP03B6,BULL-84,Garantias,2
+cuenta1,MP04A2,SILLA-BN,Saldos B,1
+cuenta1,MP04A5,SHOE-5K,Saldos B,2
+cuenta1,mp04a7,BULL-84,Garantias,1
+cuenta1,MP04B2,SHOE-5G,Saldos B,3
+cuenta2,MP04B5,MULE-PJ,Garantias,1
+cuenta2,MP04B6,MESA-77,Garantias,2
+cuenta1,MP05A4,CAFU-33,Saldos B,1
+cuenta1,MP05A5,SBEBE-9HZ,Saldos B,5
+cuenta1,MP05A6,SILLA-2K2,Saldos B,1
+cuenta1,MP05A7,MOP-11,Saldos B,1
+cuenta2,MP05B2,BANCO-7AZ,Garantias,1
+cuenta2,MP05B4,BULL-84,Garantias,1
+cuenta2,mp05b7,BICI-58,Garantias,1
+cuenta1,mp06a1,ASA-5K,Saldos A,7
+cuenta1,mp06a3,CAMA-9K,Garantias,1
+cuenta2,MP06A4,AMACA-BY,Garantias,1
+cuenta2,MP06A4,CAVA-84,Garantias,1
+cuenta1,MP06A4,TOLD-7E0,Garantias,1
+cuenta1,mp06a6,CARRI-9QQ,Saldos B,1
+cuenta1,MP07A2,CARRI-9QQ,Saldos B,1
+cuenta1,MP07A3,SILLA-BN5,Saldos B,1
+cuenta2,MP07A6,RACK-58,Garantias,1
+cuenta2,MP07A7,PATIN-84,Garantias,1
+cuenta1,mp07b3,RUED-7D,Garantias,1
+cuenta1,MP07B5,BANCO-OTT2,Garantias,1
+cuenta1,MP07B5,SHOE-7K,Saldos B,1
+cuenta2,MP07b7,TOLD-11,Garantias,1
+cuenta2,MP08A4,SILLA-11,Garantias,1
+cuenta2,MP08A5,CAMA-5GU,Garantias,1
+cuenta2,MP08A5,TOLD-11,Garantias,1
+cuenta2,MP08B4,BULL-84,Garantias,2
+cuenta2,MP08B4,TERMO-9WL,Garantias,1
+cuenta2,MP09a2,CAMA-39CQ,Garantias,1
+cuenta2,MP09A3,BANCO-5A,Garantias,1
+cuenta1,mp09a6,BANO-NA,Saldos B,1
+cuenta1,MP09B3,BANCO-4BY,Saldos B,1
+cuenta2,MP09B3,STUF-84,Garantias,1
+cuenta2,MP09B4,RACK-58,Garantias,1
+cuenta1,mp09b5,OXI-23,Garantias,1
+cuenta2,MP10A1,RACK-C2,Saldos A,1
+cuenta2,MP10A2,RACK-58,Garantias,1
+cuenta2,mp10a3,PATIN-84,Garantias,1
+cuenta2,MP10A7,SILLA-11,Garantias,2
+cuenta1,MP10B3,CARP-11,Garantias,1
+cuenta2,MP10B4,CARP-11,Garantias,1
+cuenta2,MP10B5,BICI-KX,Garantias,1
+cuenta1,MP10B6,SILLA-GU,Saldos B,1
+cuenta1,MP11A2,CAMA-5HZ,Saldos B,1
+cuenta2,MP11A2,TOLD-7E0,Garantias,1
+cuenta2,MP11A6,CARP-11,Garantias,2
+cuenta2,MP11A7,CARP-84,Garantias,1
+cuenta2,MP11B5,CUNA-9QQ,Garantias,1
+cuenta2,MP11B7,STUF-11,Garantias,2
+cuenta2,MP12A2,CARP-11,Garantias,1
+cuenta2,MP12A3,AMACA-ZM,Garantias,2
+cuenta2,MP12A3,PATIN-07,Garantias,1
+cuenta2,MP12A4,BULL-84,Garantias,1
+cuenta2,MP12A4,TOLD-7E0,Garantias,1
+cuenta2,MP12A5,DESK-84,Garantias,2
+cuenta2,MP12A5,TOLD-84,Garantias,1
+cuenta1,mp12a6,ESC-11,Saldos B,2
+cuenta2,MP12A7,PISO-9XU,Garantias,2
+cuenta2,MP12B7,DRILL-84,Garantias,1
+cuenta2,MP13A2,DRILL-84,Garantias,2
+cuenta2,MP13A3,BICI-KX,Garantias,1
+cuenta1,MP13A5,CARRI-9QQ,Saldos B,1
+cuenta2,MP13A7,BANCO-9K,Garantias,1
+cuenta1,mp13b1,SILLA-GU5,Saldos A,1
+cuenta1,MP13B4,BANCO-VKO2,Saldos B,1
+cuenta2,mp14a1,PATIN-07,Merma,1
+cuenta2,MP14A3,SART-01,Garantias,1
+cuenta1,MP14B1,MESA-01,Merma,4
+cuenta2,MP14B3,DESK-84,Garantias,1
+cuenta2,MP14B4,ASA-5K,Garantias,1
+cuenta2,MP14B5,CARP-11,Garantias,3
+cuenta1,MP14B6,SHOE-5P,Saldos B,1
+cuenta2,MP15A1,ASA-9P,Garantias,1
+cuenta2,MP15A2,DGIT-11,Garantias,2
+cuenta2,MP15A3,BANCO-VKO2,Garantias,1
+cuenta2,MP15A4,PISO-9AZ,Garantias,2
+cuenta1,MP15A6,BANCO-9V,Saldos B,2
+cuenta1,MP15A6,SHOE-7P,Saldos B,1
+cuenta2,MP15A7,RACK-58,Garantias,1
+cuenta1,mp15b1,BANCO-9A,Garantias,1
+cuenta1,mp15b1,LOCK-11,Garantias,1
+cuenta1,MP15B2,SILLA-GU,Saldos B,2
+cuenta1,mp15b3,TOLD-7E0,Garantias,1
+cuenta2,MP15B5,GAME-OQ,Garantias,1
+cuenta2,MP15B7,DESK-84,Garantias,1
+cuenta1,MP16A1,MESA-01,Saldos B,1
+cuenta2,MP16A2,PISO-9LK,Garantias,2
+cuenta2,MP16A3,CARP-6E7,Garantias,1
+cuenta2,MP16A4,TORRE-11,Garantias,1
+cuenta2,MP16A6,BANCO-4BN,Garantias,1
+cuenta1,MP16A7,ANDA-5BN,Saldos B,1
+cuenta2,MP16A7,DGIT-11,Garantias,1
+cuenta1,MP16A7,TOLD-5E7,Saldos B,2
+cuenta1,mp16b1,RACK-23,Saldos B,1
+cuenta1,mp16b3,ASA-5K,Garantias,1
+cuenta2,MP16B4,EASY-84,Garantias,1
+cuenta2,MP16B6,BANCO-9K,Garantias,1
+cuenta2,MP16B6,STUF-84,Garantias,1
+cuenta2,mp18a2,MALLA-58,Garantias,1
+cuenta2,MP18A4,CAMP-07,Garantias,1
+cuenta1,MP18A5,BANCO-9V,Saldos B,1
+cuenta2,MP18A6,BANCO-9K,Garantias,1
+cuenta1,MP18A6,SILLA-BN,Saldos B,1
+cuenta2,mp18b3,SILLA-11,Garantias,2
+cuenta2,MP18B5,RUED-11,Garantias,1
+cuenta1,mp19a2,BICI-KX,Garantias,1
+cuenta1,mp19a2,TOLD-7E0,Saldos B,1
+cuenta1,MP19A6,DESK-84,Garantias,1
+cuenta2,mp19b4,BARB-11,Garantias,1
+cuenta2,MP19B6,MOP-11,Garantias,1
+cuenta2,MP20A2,BANCO-OTT,Garantias,2
+cuenta2,MP20A3,BANCO-4BY,Garantias,1
+cuenta2,MP20A3,MESA-77,Garantias,1
+cuenta2,mp20a4,BANCO-OTT,Garantias,5
+cuenta1,mp20b2,ANDA-5BN,Saldos B,1
+cuenta1,MP21A3,BANCO-2AZ,Saldos B,1
+cuenta2,MP21A7,MESA-84,Garantias,1
+cuenta2,mp22a2,OXI-07,Garantias,2
+cuenta1,mp22a4,SILLA-AZ,Saldos B,2
+cuenta1,MP22A7,SILLA-BN,Saldos B,2
+cuenta1,MP22B2,SILLA-84,Garantias,1
+cuenta2,mp22b6,STUF-02,Saldos A,20
+cuenta2,MP23A3,PINON-29,Garantias,1
+cuenta1,MP23A4,CAMI-11,Saldos B,1
+cuenta1,MP23A4,PISO-9AZ,Saldos B,5
+cuenta1,MP24A2,BANCO-2AZ,Saldos B,1
+cuenta2,MP24B4,AMACA-BY,Garantias,1
+cuenta1,MP24B5,PANEL-5A,Saldos B,1
+cuenta1,MP25A6,AMACA-WL,Saldos B,1
+cuenta1,MP25A6,SILLA-BN5,Saldos B,1
+cuenta2,mp25b4,GAME-VI,Garantias,1
+cuenta2,MP26A2,DESK-84,Garantias,1
+cuenta2,MP26A4,LAMB-5LK,Garantias,1
+cuenta1,MP26A6,BARB-BY,Saldos B,1
+cuenta1,MP26A6,SILLA-GU,Saldos B,1
+cuenta1,mp26b2,CAVA-11,Saldos B,1
+cuenta1,mp26b5,MESA-VKO,Saldos B,1
+cuenta2,MP27A2,TOLD-11,Garantias,2
+cuenta2,mp27a4,CALE-11,Garantias,1
+cuenta2,mp27a4,MOP-11,Garantias,1
+cuenta2,MP27A5,DRILL-84,Garantias,1
+cuenta1,MP27A7,SHOE-7K,Saldos B,1
+cuenta1,MP27B5,ANDA-5BN,Saldos B,1
+cuenta2,MP28A4,BANO-NA,Garantias,1
+cuenta2,MP28A4,SILLA-11,Garantias,2
+cuenta2,MP28A7,BANO-NT,Garantias,1
+cuenta1,MP28B2,CARRI-9HZ,Saldos B,1
+cuenta1,MP28B2,SHOE-7K,Saldos B,2
+cuenta1,mp28b5,BANCO-OTT2,Garantias,1
+cuenta2,MP29A2,BANCO-2BN,Garantias,1
+cuenta2,MP29A2,SHOE-7P,Garantias,1
+cuenta1,MP29A3,SILLA-AZ5,Saldos B,1
+cuenta1,MP29A5,MCENT-9BY,Saldos B,1
+cuenta2,MP29A7,MESA-77,Garantias,1
+cuenta1,mp29b2,CAFU-33,Garantias,1
+cuenta1,MP29B3,SILLA-BN,Saldos B,1
+cuenta1,MP29B6,AMACA-BY,Saldos B,1
+cuenta1,MP30A7,CAVA-11,Saldos B,1
+cuenta1,MP31A2,BANO-NA,Saldos B,1
+cuenta2,MP31A7,AMACA-WL,Garantias,2
+cuenta2,MP31A7,BICI-WL,Garantias,1
+cuenta1,mp31a7,GAME-ZM,Garantias,1
+cuenta2,MP31A7,PATIN-84,Garantias,2
+cuenta2,MP31A7,TERMO-9GU,Garantias,1
+cuenta1,MP32A7,SILLA-AZ,Saldos B,1
+cuenta1,MP33A7,CAVA-84,Saldos B,1
+cuenta1,MP33A7,MECE-9ZM,Saldos B,1
+cuenta1,mp33b2,SILLA-07,Garantias,1
+cuenta2,MQS01A1,JUMP-11,Saldos A,4
+cuenta1,MQS01B5,MESA-11,Saldos B,32
+cuenta1,mqs03a1,PATIN-07,Saldos A,7
+cuenta2,MQS04B1,BICI-84,Saldos A,6
+cuenta1,MQS05P1,AMACA-BY,Saldos A,7
+cuenta1,MQS06A2,BANCO-OTT,Saldos B,2
+cuenta1,MQS06B3,MALLA-58,Saldos B,4
+cuenta2,MQS06P4,MTV1-GU,Saldos A,5
+cuenta1,MQS07A5,SHOE-5K,Saldos B,1
+cuenta1,mqs07p2,MOP-11,Saldos A,2
+cuenta1,MQS08A4,DESK-84,Saldos B,34
+cuenta1,mqs08p1,TOCA-9LK,Saldos A,6
+cuenta1,MQS09A3,BANCO-2AZ,Saldos B,1
+cuenta1,MQS09A3,SILLA-HZ5,Saldos B,1
+cuenta1,MQS09B2,STUF-01,Saldos B,2
+cuenta1,MQS09P4,CARRI-9QQ,Saldos A,7
+cuenta1,Mqs10a3,SILLA-AZ5,Saldos B,1
+cuenta1,mqs10b5,SILLA-HZ,Saldos B,1
+cuenta1,mqs11a3,BANCO-4BN,Saldos B,1
+cuenta1,mqs11a3,TOLD-5E7,Saldos B,1
+cuenta1,mqs11a5,LAMB-9BN,Saldos B,1
+cuenta1,MQS11B2,SBEBE-9ZM,Saldos B,1
+cuenta1,mqs11p3,MECE-9AZ,Saldos A,4
+cuenta1,mqs12a3,PATIN-07,Saldos B,1
+cuenta1,mqs12p2,COLCH-9W,Saldos A,1
+cuenta1,MQS13A2,CAMP-07,Saldos B,1
+cuenta1,MQS13A3,SILLA-AZ5,Saldos B,1
+cuenta1,mqs13b2,MESA-77,Saldos B,3
+cuenta1,MQS13B4,DESK-84,Saldos B,18
+cuenta1,MQS14A3,MPARED-9LK,Saldos B,1
+cuenta1,MQS14A4,SILLA-AZ,Saldos B,1
+cuenta1,mqs14p4,MESA-07,Saldos A,10
+cuenta1,MQS15A3,SILLA-BN,Saldos B,1
+cuenta1,MQS15A5,PINON-29,Saldos B,27
+cuenta1,mqs15b3,DESK-84,Garantias,1
+cuenta1,MQS15B4,MURO-58,Saldos B,1
+cuenta1,MQS15P1,STUF-84,Saldos A,1
+cuenta1,MQS15P4,DESK-92,Saldos A,4
+cuenta2,MQS16A4,BULL-84,Garantias,6
+cuenta2,MQS16A4,TERMO-9ZM,Garantias,2
+cuenta1,Mqs16b2,OXI-07,Garantias,1
+cuenta1,MQS16B5,MESA-11,Saldos B,2
+cuenta1,MQS17B5,CAMI-84,Saldos B,3
+cuenta1,MQS18A4,BANCO-5A,Saldos B,1
+cuenta1,MQS18B4,STUF-07,Saldos B,1
+cuenta1,MQS19A3,MESA-OTT,Saldos B,1
+cuenta1,MQS19B2,RACK-42,Saldos B,1
+cuenta1,MQS19B5,LAMB-5BN,Saldos B,1
+cuenta1,MQS20A2,MECE-5AZ,Saldos B,2
+cuenta2,MQS20A5,COOK-07,Garantias,1
+cuenta1,MQS20B3,JADE-84,Saldos B,1
+cuenta2,MQS20P3,PANEL-5A,Saldos A,5
+cuenta2,MQS21A2,CAMI-23P,Saldos A,2
+cuenta1,MQS21B3,BANO-NT,Saldos B,1
+cuenta2,MQS21P5,CLOS-92,Saldos A,1
+cuenta2,MQS22P3,COOK-92,Saldos A,3
+cuenta2,MQS23P1,BURO-9SWN,Saldos A,3
+cuenta1,MQS23P6,SILLA-7V,Saldos A,3
+cuenta1,MQS24P5,SHOE-7K,Saldos A,16
+cuenta2,MQS25P4,GRAV-9K,Saldos A,5
+cuenta2,MQS26P4,CUNA-9QQ,Saldos A,2
+cuenta1,MQS27A2,SHOE-7P,Saldos B,1
+cuenta1,MQS27A3,LAMB-9BN,Saldos B,3
+cuenta1,MQS27A3,SILLA-BN5,Saldos B,1
+cuenta1,MQS27A4,SILLA-58,Saldos B,1
+cuenta1,MQS27A5,SHOE-7P,Saldos B,3
+cuenta1,MQS27B2,MOP-11,Saldos B,1
+cuenta2,MQS27P1,MURO-71,Saldos A,6
+cuenta1,mqs27p5,SHOE-5K,Saldos A,1
+cuenta1,MQS28A2,MALLA-58,Saldos B,1
+cuenta1,MQS28A2,SILLA-11,Saldos B,4
+cuenta1,MQS28A3,SILLA-5K,Saldos B,1
+cuenta1,MQS28A5,BANCO-2AZ,Saldos B,1
+cuenta1,MQS28A5,SART-84,Saldos B,3
+cuenta1,MQS28B2,ASA-9P,Saldos B,1
+cuenta1,MQS28B2,SHOE-7K,Saldos B,1
+cuenta1,MQS28B4,AMACA-ZM,Saldos B,1
+cuenta1,MQS28B4,SHOE-7P,Saldos B,1
+cuenta1,mqs28p3,BIDU-01,Saldos A,2
+cuenta1,MQS29A2,BANO-NA,Saldos B,17
+cuenta1,MQS29A3,CAFU-33,Saldos B,2
+cuenta1,MQS29A4,SHOE-7P,Saldos B,1
+cuenta1,MQS29B2,SHOE-23K,Saldos B,1
+cuenta1,MQS29B3,JADE-07,Saldos B,1
+cuenta1,MQS29B4,ASA-9P,Saldos B,2
+cuenta1,MQS29B5,JADE-07,Saldos B,3
+cuenta1,MQS29P3,JADE-07,Saldos A,5
+cuenta1,mqs30a2,CARRI-9HZ,Saldos B,1
+cuenta1,MQS30A3,BANO-NT,Saldos B,1
+cuenta1,MQS30A5,COOK-92,Saldos B,1
+cuenta1,MQS30B2,CALE-11,Saldos B,1
+cuenta1,MQS30B2,STUF-07,Saldos B,1
+cuenta1,MQS30B3,SHOE-23K,Saldos B,3
+cuenta1,mqs30b4,JADE-07,Saldos B,3
+cuenta1,mqs30b4,SHOE-7P,Saldos B,1
+cuenta2,MQS30P6,RACK-42,Saldos A,3
+cuenta1,MQS31A2,SHOE-7P,Saldos B,1
+cuenta1,MQS31A5,MURO-00,Saldos B,1
+cuenta1,MQS31B2,STUF-01,Saldos B,1
+cuenta2,MQS31P2,TERMO-9ZM,Saldos A,4
+cuenta2,MQS31P7,EASY-92,Saldos A,5
+cuenta1,MQS32P6,JUMP-5HZ,Saldos A,10
+cuenta1,MQS33P2,508-ZM,Saldos A,1
+cuenta1,MQS33P7,MALLA-84,Saldos A,5
+cuenta2,MR101A2,BANCO-9A,Garantias,1
+cuenta2,MR102A2,SART-84,Garantias,1
+cuenta2,MR102A3,SILLA-BN,Garantias,1
+cuenta2,MR102B2,BANCO-VKO,Garantias,1
+cuenta2,MR102B3,DGIT-11,Garantias,1
+cuenta2,MR102B4,CAMA-9O,Garantias,1
+cuenta2,MR102B4,SILLA-AZ,Garantias,3
+cuenta2,MR102B5,ESPE-V631,Garantias,1
+cuenta2,MR103A3,BANCO-7BN,Garantias,1
+cuenta2,MR103A3,JADE-92,Garantias,1
+cuenta2,MR103A4,SILLA-11,Garantias,2
+cuenta2,MR103B2,BANCO-OTT,Garantias,1
+cuenta2,MR103B4,BANCO-4AZ,Garantias,1
+cuenta2,MR103B4,TOUC-84,Garantias,4
+cuenta2,MR104B5,ASA-5K,Garantias,1
+cuenta2,MR104B5,LAMB-9BN,Garantias,1
+cuenta2,MR18B1,CAMA-7CQ,Saldos A,2
+cuenta2,MR201A3,LAMB-9LK,Garantias,1
+cuenta2,MR201B4,BANCO-9A,Garantias,3
+cuenta2,MR201B4,SHOE-ZY,Garantias,1
+cuenta1,mr202a2,MESA-VKO,Saldos B,1
+cuenta1,MR203A4,SILLA-11,Saldos B,6
+cuenta1,MR204A2,MPARED-9LK,Saldos B,1
+cuenta1,MR204A4,SILLA-2A2,Saldos B,1
+cuenta1,mr20a5,MESA-77,Saldos B,10
+cuenta1,MRS01B1,BANCO-VKO,Saldos A,10
+cuenta1,MRS02A3,SILLA-5A,Saldos B,1
+cuenta1,MRS02B4,BANCO-9V,Saldos B,1
+cuenta1,MRS03A2,TOLD-7E0,Saldos B,1
+cuenta1,MRS03A5,TOLD-11,Saldos B,39
+cuenta1,mrs03b1,CAMA-7CQ,Saldos A,1
+cuenta2,MRS04A1,BANCO-OTT,Saldos A,15
+cuenta2,Mrs04b1,RUED-11,Saldos A,2
+cuenta1,MRS04B5,SILLA-BN,Saldos B,1
+cuenta1,MRS05A4,BANCO-9V,Saldos B,2
+cuenta1,MRS05A6,MTV1-GU,Saldos B,1
+cuenta1,MRS05B4,BANCO-9V,Saldos B,1
+cuenta1,MRS05B6,CUNA-9AZ,Saldos B,1
+cuenta1,MRS06A4,BANCO-OTT,Saldos B,3
+cuenta1,MRS06A7,TOLD-7E0,Saldos B,1
+cuenta1,MRS06B5,BANO-NT,Saldos B,1
+cuenta1,MRS07A1,OXI-11,Saldos A,16
+cuenta2,MRS07A6,BANCO-7AZ,Garantias,1
+cuenta1,mrs07a6,OXI-23,Garantias,1
+cuenta1,MRS07A7,SILLA-LT,Saldos B,1
+cuenta1,mrs07b2,SHOE-23K,Saldos B,1
+cuenta1,MRS07B5,CUNA-9HZ,Saldos B,1
+cuenta1,MRS07B7,SILLA-BN,Saldos B,2
+cuenta1,MRS08A6,SHOE-23K,Saldos B,1
+cuenta1,MRS08B3,MESA-77,Saldos B,21
+cuenta1,MRS09A2,ESPE-G65,Saldos B,6
+cuenta1,mrs09a3,SILLA-11,Saldos B,3
+cuenta1,MRS09A4,SILLA-2K,Saldos B,1
+cuenta1,MRS09A6,PISO-9LK,Saldos B,1
+cuenta1,MRS09b1,SILLA-2A,Saldos A,1
+cuenta1,MRS10A4,ASA-7V,Saldos B,1
+cuenta1,MRS10A4,RACK-58,Saldos B,1
+cuenta2,MRS10A7,CAMI-23,Garantias,1
+cuenta2,mrs10b2,BANCO-9K,Garantias,3
+cuenta2,MRS10B7,CARP-6E7,Garantias,2
+cuenta1,MRS11A5,ANDA-5BN,Saldos B,2
+cuenta2,MRS11A7,BULL-84,Garantias,1
+cuenta1,mrs11b1,GAME-VI,Saldos A,7
+cuenta1,MRS12A2,LAMB-9LK,Saldos B,6
+cuenta1,MRS12A4,CLOS-07,Saldos B,1
+cuenta1,MRS12A5,SHOE-7K,Saldos B,2
+cuenta2,MRS12A7,DESK-11,Garantias,1
+cuenta2,MRS12A7,TOLD-7E0,Garantias,1
+cuenta1,MRS12B3,MULE-TJ,Saldos B,1
+cuenta2,MRS12B5,DRILL-84,Garantias,1
+cuenta1,mrs13a3,COLCH-9W,Saldos B,7
+cuenta2,MRS13A5,BANCO-9K,Garantias,2
+cuenta1,MRS13A6,CUNA-9QQ,Saldos B,1
+cuenta2,MRS13B2,BANCO-9V,Garantias,3
+cuenta2,MRS13B4,BANCO-OTT,Garantias,1
+cuenta2,MRS13B5,BANO-NT,Garantias,2
+cuenta2,MRS13B5,PISO-9AZ,Garantias,1
+cuenta2,MRS13B6,BICI-WL,Garantias,1
+cuenta1,mrs14a1,BANCO-4BY,Saldos A,9
+cuenta1,MRS14A7,BANO-NA,Saldos B,1
+cuenta2,MRS14B4,BANCO-9V,Garantias,1
+cuenta2,MRS14B6,CARP-6E7,Garantias,2
+cuenta2,MRS15A2,BANCO-9A,Garantias,1
+cuenta2,MRS15A3,DESK-84,Garantias,1
+cuenta2,MRS15A3,TERMO-9BN,Garantias,1
+cuenta2,MRS15A6,SILLA-ZN58,Garantias,1
+cuenta2,MRS15B2,TERMO-9BN,Garantias,1
+cuenta2,MRS15B6,BULL-01,Garantias,1
+cuenta2,MRS15B7,DRILL-84,Garantias,1
+cuenta1,MRS16A4,ANDA-5BN,Saldos B,1
+cuenta1,MRS16A4,SILLA-5A,Saldos B,1
+cuenta1,MRS16A7,LAMB-9LK,Saldos B,1
+cuenta2,MRS16B1,COBE-11,Saldos A,4
+cuenta1,MRS16B3,RACK-42,Saldos B,1
+cuenta2,MRS17A2,BICI-KX,Garantias,1
+cuenta1,MRS17A4,BANCO-9K,Saldos B,11
+cuenta1,MRS17B4,BANO-NT,Saldos B,1
+cuenta1,MRS17B6,CARP-84,Merma,5
+cuenta1,mrs17b7,SILLA-ZN58,Garantias,9
+cuenta1,MRS18A3,LAMB-9BN,Saldos B,2
+cuenta1,mrs18a6,CARRI-9HZ,Saldos B,1
+cuenta2,mrs18a7,JADE-84,Garantias,1
+cuenta1,MRS18B1,MCENT-9BY,Saldos A,4
+cuenta1,MRS18B5,SILLA-84,Saldos B,2
+cuenta1,MRS19A6,CARRI-9HZ,Saldos B,1
+cuenta2,MRS19B2,JADE-11,Garantias,2
+cuenta1,MRS19B6,SBEBE-9HZ,Saldos B,1
+cuenta2,PATIO,BANCO-5A,Garantias,2
+cuenta2,PATIO,BANCO-VKO2,Garantias,1
+cuenta1,PATIO,CAMI-23,Saldos B,12
+cuenta2,PATIO,COOK-92,Garantias,1
+cuenta1,PATIO,GAME-VI,Saldos B,3
+cuenta1,PATIO,MULE-PJ,Saldos B,1
+cuenta1,PATIO,PINOB-13,Saldos B,8
+cuenta1,PATIO,RACK-44,Garantias,1
+cuenta1,PATIO,SART-07,Saldos B,1
+cuenta1,PATIO,TERMO-9GU,Saldos B,5
+cuenta2,plancha,MESA-77,Garantias,2
+cuenta1,RA,BANCO-9V,Saldos B,23
+cuenta1,RA,BANO-NA,Saldos B,2
+cuenta1,RA,PINON-13,Saldos B,41
+cuenta1,REACONDICIONADO,CAMA-9K,Saldos B,1

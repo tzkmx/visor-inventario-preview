@@ -1,0 +1,4 @@
+﻿Cuenta,Ubicación,SKU,Almacén,Cantidad
+prueba,MA01A1,"SKU, COMA","Saldos ""A""",2
+prueba,MA02A1,"SKU con
+salto",Merma,"1,200"
