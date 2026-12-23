@@ -296,6 +296,27 @@ function hasMix(location,kind){
  const context=Object.freeze({profile:PROFILE||'default',location,kind,values:Object.freeze(list.slice()),rows:Object.freeze(pluginContextRows(g.rows))});
  return VisorHooks.applyFilter('ignoreMixAlert',false,context)!==true;
 }
+// Los modos nativos siempre están disponibles; los plugins agregan modos mediante un hook.
+const builtinLocationModes=Object.freeze([
+ Object.freeze({value:'contiene',label:'Contiene',description:'contiene ',match:(u,t)=>u.includes(t)}),
+ Object.freeze({value:'empieza',label:'Empieza con',description:'empieza con ',match:(u,t)=>u.startsWith(t)}),
+ Object.freeze({value:'exacta',label:'Exacta',description:'= ',match:(u,t)=>u===t})
+]);
+let locationModes=builtinLocationModes;
+function initLocationModes(){
+ const offered=VisorHooks.applyFilter('locationMatchModes',builtinLocationModes,Object.freeze({profile:PROFILE||'default'}));
+ const seen=new Set(builtinLocationModes.map(x=>x.value));
+ const extra=[];
+ if(Array.isArray(offered)) for(const m of offered){
+  if(!m||typeof m.value!=='string'||!/^[a-z][a-z0-9_-]{0,39}$/.test(m.value)||seen.has(m.value)||typeof m.label!=='string'||!m.label.trim()||typeof m.description!=='string'||typeof m.match!=='function')continue;
+  seen.add(m.value);extra.push(Object.freeze({value:m.value,label:m.label,description:m.description,match:m.match}));
+ }
+ locationModes=Object.freeze([...builtinLocationModes,...extra]);
+ const select=$('#fModo');select.replaceChildren();
+ for(const mode of locationModes){const option=document.createElement('option');option.value=mode.value;option.textContent=mode.label;select.appendChild(option)}
+}
+function findLocationMode(value){return locationModes.find(mode=>mode.value===value)||locationModes[0]}
+function locationMatches(mode,location,term){try{return mode.match(location,term)===true}catch(e){console.error('Plugin location mode '+mode.value,e);return false}}
 const defaultF=()=>({ubic:'',modo:'contiene',sku:'',cta:'',alm:'',tipo:'',mAlm:false,mCta:false});
 const TIPO_LABEL={rack:'racks válidos',especial:'especiales',nodoc:'pasillo no documentado',dudosa:'dudosas'};
 
@@ -491,7 +512,7 @@ const terms=s=>String(s).split(/[,;\n]+/).map(U).filter(Boolean);
 function filtered(){
   const tu=terms(F.ubic), ts=terms(F.sku);
   return viewRows.filter(r=>{
-    if(tu.length&&!tu.some(t=>F.modo==='empieza'?r.u.startsWith(t):F.modo==='exacta'?r.u===t:r.u.includes(t))) return false;
+    if(tu.length&&!tu.some(t=>locationMatches(findLocationMode(F.modo),r.u,t))) return false;
     if(ts.length&&!ts.some(t=>r.s.includes(t))) return false;
     if(F.cta&&r.c!==F.cta) return false;
     if(F.alm&&r.a!==F.alm) return false;
@@ -505,7 +526,7 @@ function filtered(){
 
 function describe(f){
   const p=[], tu=terms(f.ubic), ts=terms(f.sku);
-  if(tu.length) p.push('ubicación '+(f.modo==='empieza'?'empieza con ':f.modo==='exacta'?'= ':'contiene ')+tu.join(' | '));
+  if(tu.length) p.push('ubicación '+findLocationMode(f.modo).description+tu.join(' | '));
   if(ts.length) p.push('SKU contiene '+ts.join(' | '));
   if(f.cta) p.push('cuenta '+f.cta);
   if(f.alm) p.push('almacén '+f.alm);
@@ -704,7 +725,7 @@ function renderAll(save=true){renderStatus();renderChips();renderNoteBox();rende
 function renderFiltered(){limit=60;renderNoteBox();renderResults();renderReport();persist();const fr=filtered();VisorHooks.doAction('afterFilter',Object.freeze({profile:PROFILE||'default',filters:Object.freeze({...F}),rows:fr.length,locations:new Set(fr.map(r=>r.u)).size,pieces:fr.reduce((n,r)=>n+r.q,0)}))}
 
 function setInputs(){
-  $('#fUbic').value=F.ubic; $('#fModo').value=F.modo; $('#fSku').value=F.sku;
+  F.modo=findLocationMode(F.modo).value; $('#fUbic').value=F.ubic; $('#fModo').value=F.modo; $('#fSku').value=F.sku;
   $('#fmAlm').checked=F.mAlm; $('#fmCta').checked=F.mCta;
   $$('#tabs .btn').forEach(b=>b.classList.toggle('on',b.dataset.tab===tab));
   $$('[data-view]').forEach(b=>b.classList.toggle('on',b.dataset.view===view));
@@ -872,6 +893,7 @@ $('#undoClose').addEventListener('click',()=>{undo=null;$('#undoBar').hidden=tru
 function boot(d){
   d=d||{};
   if(INVALID_PROFILE){$('#status').textContent='Perfil inválido en la URL';$('#loadMsg').className='msg err';$('#loadMsg').textContent='Usa solo letras, números, guion o guion bajo en ?perfil=... (máximo 40 caracteres).';$$('button,input,select,textarea').forEach(e=>e.disabled=true);return;}
+  initLocationModes();
   const saved=store.get(LS.d);
   if(saved&&Array.isArray(saved.rows)){rows=saved.rows.map(([c,u,s,a,q])=>({c,u,s,a,q}));meta={ts:saved.ts,label:saved.label,cutoff:saved.cutoff||null};if(saved.backup&&Object.prototype.hasOwnProperty.call(saved.backup,'saved'))loadUndo={saved:saved.backup.saved}}
   index();

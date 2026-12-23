@@ -1,6 +1,6 @@
 /* Service worker: red primero (así las actualizaciones llegan solas) y copia local si no hay internet.
    Para forzar una actualización de la copia local, cambia el número de VERSION. */
-const VERSION = 'visorinv-v13';
+const VERSION = 'visorinv-v14';
 const ARCHIVOS = ['./', 'index.html', 'datos-ejemplo.csv', 'xlsx.full.min.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png'];
 
 self.addEventListener('install', e => {

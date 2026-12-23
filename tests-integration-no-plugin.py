@@ -11,11 +11,11 @@ HTML = (ROOT / "index.html").read_text(encoding="utf-8")
 APP = re.findall(r"<script>(.*?)</script>", HTML, re.S)[0]
 APP = APP.replace(
     "const hot=window.claude?.hot;",
-    "globalThis.TEST={boot,loadExample,previewLoad,commitPendingLoad,filter:filtered,renderFiltered,index,hasMix,getPending:()=>pendingLoad,getRows:()=>rows,getVisible:()=>viewRows,getHooks:()=>VisorHooks,getLS:()=>LS}; return;\nconst hot=window.claude?.hot;",
+    "globalThis.TEST={boot,loadExample,previewLoad,commitPendingLoad,filter:filtered,renderFiltered,index,hasMix,getPending:()=>pendingLoad,getRows:()=>rows,getVisible:()=>viewRows,getHooks:()=>VisorHooks,getLS:()=>LS,setFilters:x=>{F={...F,...x}},getFilters:()=>F,getModes:()=>locationModes}; return;\nconst hot=window.claude?.hot;",
 )
 
 PRELUDE = r'''
-const els={};function element(s){if(!els[s])els[s]={value:'',textContent:'',hidden:false,innerHTML:'',open:true,dataset:{},classList:{toggle(){}},addEventListener(type,fn){this['on'+type]=fn},setAttribute(){},scrollIntoView(){},focus(){}};return els[s]}
+const els={};function element(s){if(!els[s])els[s]={value:'',textContent:'',hidden:false,innerHTML:'',open:true,dataset:{},classList:{toggle(){}},addEventListener(type,fn){this['on'+type]=fn},replaceChildren(){this.options=[]},appendChild(n){(this.options||(this.options=[])).push(n)},setAttribute(){},scrollIntoView(){},focus(){}};return els[s]}
 globalThis.document={querySelector:element,querySelectorAll:()=>[],addEventListener(){},createElement(){return {set src(v){this._src=v},get src(){return this._src},set async(v){},set onload(v){this._load=v},set onerror(v){this._error=v}}},head:{appendChild(n){globalThis.pluginNode=n;setTimeout(()=>{if(n._error)n._error()},0)}}};
 globalThis.URLSearchParams=class{constructor(q){this.q=q}get(k){let m=this.q.match(new RegExp('(?:\\?|&)'+k+'=([^&]*)'));return m?decodeURIComponent(m[1]):null}};
 globalThis.location={search:'?perfil=alpha'};globalThis.window={};globalThis.navigator={};globalThis.requests=[];
@@ -115,6 +115,23 @@ def test_loaded_plugin_and_contexts():
     assert c.eval("got.afterFilter.profile==='alpha' && Object.keys(got.afterFilter).sort().join(',')==='filters,locations,pieces,profile,rows'")
     assert c.eval("Object.isFrozen(got.afterLoad)&&Object.isFrozen(got.afterPreview)&&Object.isFrozen(got.afterImport)&&Object.isFrozen(got.afterFilter)&&Object.isFrozen(got.afterFilter.filters)")
 
+def test_location_modes():
+    c = env()
+    c.eval("""TEST.getHooks().addFilter('locationMatchModes',(modes,ctx)=>modes.concat([
+      {value:'termina',label:'Termina con',description:'termina con ',match:(u,t)=>u.endsWith(t)},
+      {value:'contiene',label:'Manipulada',description:'mala',match:()=>false},
+      {value:'invalida',label:'',description:'',match:()=>true}
+    ]));pluginNode._load();TEST.boot({});""")
+    assert c.eval("TEST.getModes().map(m=>m.value).join(',')==='contiene,empieza,exacta,termina'")
+    assert c.eval("element('#fModo').options.map(o=>o.textContent).join('|')==='Contiene|Empieza con|Exacta|Termina con'")
+    c.eval("TEST.getRows().push({c:'a',u:'MA01A1',s:'S1',a:'X',q:1},{c:'a',u:'MA02A2',s:'S2',a:'X',q:2},{c:'a',u:'MA03A1',s:'S3',a:'X',q:3});TEST.index()")
+    c.eval("TEST.setFilters({ubic:'A1',modo:'termina'});TEST.renderFiltered()")
+    assert c.eval("TEST.filter().map(x=>x.u).join(',')==='MA01A1,MA03A1'")
+    c.eval("TEST.setFilters({ubic:'A1,A2',modo:'termina',sku:'S2'});TEST.renderFiltered()")
+    assert c.eval("TEST.filter().length===1&&TEST.filter()[0].u==='MA02A2'")
+    c.eval("TEST.boot({F:{ubic:'A1',modo:'termina'}})")
+    assert c.eval("TEST.getFilters().modo==='termina' && element('#fModo').value==='termina'")
+
 def test_failed_plugin_and_base_profile():
     # Failed profile script load is silent and leaves hooks empty.
     c = env()
@@ -126,6 +143,10 @@ def test_failed_plugin_and_base_profile():
     assert b.eval("typeof pluginNode==='undefined' && TEST.getLS().d==='visorinv.datos.v1'")
     b.eval("TEST.boot({})")
     assert b.eval("TEST.getHooks().applyFilter('unknown',false,{})===false")
+    assert b.eval("TEST.getModes().map(x=>x.value).join(',')==='contiene,empieza,exacta'")
+    # An unavailable saved extension falls back to the baseline mode.
+    b.eval("TEST.setFilters({modo:'termina'});TEST.boot({F:{modo:'termina'}})")
+    assert b.eval("TEST.getFilters().modo==='contiene'")
     # Another profile gets its own script name and storage namespace.
     alpha = env('?perfil=Alpha'); beta = env('?perfil=beta')
     assert alpha.eval("pluginNode.src.endsWith('/alpha.js')&&TEST.getLS().d==='visorinv.perfil.alpha.datos.v1'")
@@ -135,5 +156,6 @@ if __name__ == '__main__':
     assert APP != re.findall(r"<script>(.*?)</script>", HTML, re.S)[0], "Could not instrument app startup"
     test_plugin_absent()
     test_loaded_plugin_and_contexts()
+    test_location_modes()
     test_failed_plugin_and_base_profile()
     print('PASS: plugin ausente/presente/fallido; perfil base; filtros y acciones; inmutabilidad; carga y respaldo')
